@@ -1,0 +1,14 @@
+{
+  "name": "css-selector",
+  "version": "1.0.0",
+  "description": "This is my CSS selector App in node js",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon script.js"
+  },
+  "author": "Manish Vairavanathan",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
