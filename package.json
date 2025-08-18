@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "This is my CSS selector App in node js",
   "main": "index.js",
-  "scripts": {
+  "type": "module",
+    "scripts": {
     "start": "nodemon script.js"
   },
   "author": "Manish Vairavanathan",
