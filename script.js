@@ -1,7 +1,7 @@
-import https from 'https'
-import fs from 'fs'
+import https from 'https';
+import * as cheerio from 'cheerio';
 
-const parameters = process.argv
+const parameters = process.argv;
 
 
 const url = parameters[2];
@@ -20,16 +20,13 @@ https.get(url, (res) => {
     })
     
     res.on('end', () => {
-        fs.writeFile('index.html', data, (err) => {
-            if(err){
-                console.error('Failed to write file:', err);
-            }
-        }) 
     
 
-})
-  
+    const $ = cheerio.load(data);
 
+    console.log($(selector).text());
+    
+})  
 })
     
 
